@@ -1,0 +1,32 @@
+# Keerthikumar Sampathkumar
+
+Independent researcher in software testing. I work with an AI assistant (Claude, by Anthropic) and I say so on every record: the AI helps select, convert and label cases, so my results are labelled as such until an independent person has re-scored them.
+
+ORCID: https://orcid.org/0009-0005-5615-015X
+
+## A family of three questions about values in software
+
+| Project | The question | Link |
+|---|---|---|
+| **Reasoned Absence** | Why is this value missing? | https://doi.org/10.5281/zenodo.25051098 |
+| **Keyed Values** | What does this cached value depend on? A cached value must not depend on anything its cache key leaves out. | https://doi.org/10.5281/zenodo.25489153 (repo: https://github.com/KeerthikumarSampathkumar/keyed-values) |
+| **Reasoned Freshness** | How old is this value? | https://github.com/KeerthikumarSampathkumar/reasoned-freshness |
+
+## Evidence and studies
+
+- **Witness-based testing of four bug classes, and a prospective test of Keyed Values 0.4.2** (preprint). Change one factor, run twice, report two disagreeing inputs. Pre-set pass bar; failed conditions reported. https://doi.org/10.5281/zenodo.25519571
+  - Evidence kit (plans, harness, case files, logs, hashes): https://doi.org/10.5281/zenodo.25518215
+  - Request for an independent re-score of 10 cases: https://github.com/KeerthikumarSampathkumar/witness-testing-review (still open)
+- **Keyed Values real-world corpus**: a pre-registered scan of the GitHub Advisory Database found 52 fixed public bugs of this type from 39 packages. Labels are mine and Claude's, not independently checked; 185 advisories were excluded on titles alone, so the count is a floor. https://doi.org/10.5281/zenodo.25568028
+- **Signature-coverage witness test**: a frozen plan, then a case-supply check. A web-search attempt found at most 4 cases; a systematic scan of the advisory database found 23 distinct cases (12 outside the well-studied XML-signature-wrapping family), so the pre-set stop rule was not triggered. Stage C (building the checker) has not started and waits for an independent reviewer. https://doi.org/10.5281/zenodo.25567602 (repo: https://github.com/KeerthikumarSampathkumar/sigcover-plan)
+
+## How I try to work
+
+- Plans, rules and pass bars are written and hashed before results are looked at.
+- Negative and weak results are published (for example: 0 confirmed findings in an external test of 40 packages; a failed search method that a better method replaced).
+- Nothing is sent to a project's maintainers without a reproduction that does not use my tool.
+- Limits are stated on each record: one researcher plus one AI, no independent re-score yet, narrow targets.
+
+## Looking for
+
+An independent reviewer for the witness-testing re-score (about 30 minutes, 10 cases). See the review repository above.
