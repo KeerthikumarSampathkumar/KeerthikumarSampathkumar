@@ -10,7 +10,7 @@ ORCID: https://orcid.org/0009-0005-5615-015X
 |---|---|---|
 | **Reasoned Absence** | Why is this value missing? | https://doi.org/10.5281/zenodo.25051098 |
 | **Keyed Values** | What does this cached value depend on? A cached value must not depend on anything its cache key leaves out. | https://doi.org/10.5281/zenodo.25489153 (repo: https://github.com/KeerthikumarSampathkumar/keyed-values) |
-| **Reasoned Freshness** | How old is this value? | https://github.com/KeerthikumarSampathkumar/reasoned-freshness |
+ **Reasoned Freshness** | How old is this value? | https://doi.org/10.5281/zenodo.25330422 (repo: https://github.com/KeerthikumarSampathkumar/reasoned-freshness) 
 
 ## Evidence and studies
 
