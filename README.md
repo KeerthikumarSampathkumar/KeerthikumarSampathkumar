@@ -9,7 +9,7 @@ ORCID: https://orcid.org/0009-0005-5615-015X
 | Project | The question | Link |
 |---|---|---|
 | **Reasoned Absence** | Why is this value missing? | https://doi.org/10.5281/zenodo.25051098 |
-| **Keyed Values** | What does this cached value depend on? A cached value must not depend on anything its cache key leaves out. | https://doi.org/10.5281/zenodo.25489153 (repo: https://github.com/KeerthikumarSampathkumar/keyed-values) |
+| **Keyed Values** | What does this cached value depend on? A cached value must not depend on anything its cache key leaves out. | https://doi.org/10.5281/zenodo.25602245 (version 0.5.0; all versions: https://doi.org/10.5281/zenodo.25232783; repo: https://github.com/KeerthikumarSampathkumar/keyed-values) |
 | **Reasoned Freshness** | How old is this value? | https://doi.org/10.5281/zenodo.25330422 (repo: https://github.com/KeerthikumarSampathkumar/reasoned-freshness) |
 
 ## Evidence and studies
@@ -17,6 +17,7 @@ ORCID: https://orcid.org/0009-0005-5615-015X
 - **Witness-based testing of four bug classes, and a prospective test of Keyed Values 0.4.2** (preprint, version 2). Change one factor, run twice, report two disagreeing inputs. Pre-set pass bar; failed conditions reported. Version 2 adds a small extension (Round 5): three more datetime cases, all caught, and a new stale-grant check that caught both cases that qualified (two cases, so no rate is claimed). The first study's numbers are unchanged. https://doi.org/10.5281/zenodo.25597475 (all versions: https://doi.org/10.5281/zenodo.25519571)
   - Evidence kit, version 22 (plans, harness, case files, logs, hashes, Round 5): https://doi.org/10.5281/zenodo.25597103 (all versions: https://doi.org/10.5281/zenodo.25518214)
   - Request for an independent re-score of 10 cases: https://github.com/KeerthikumarSampathkumar/witness-testing-review (still open)
+- **Keyed Values 0.5.0**: adds a cachetools-compatible adapter, so converting a project is a one-line import change. Plan and 21 acceptance tests were committed before the code; all pass. The real-code check on airbyte-cdk was only partly met (7 tests passed against 8 in the baseline), and that is reported. The checking logic is unchanged from 0.4.2. https://doi.org/10.5281/zenodo.25602245
 - **Keyed Values, second external test**: a pre-registered scan of the 5,000 most-downloaded PyPI packages for real code the tool can check. 37 packages declare a listed cache library, 1 qualified, 0 alarms; the usability bar was not met, so the tool is not yet practical on real projects without more work. Plan and scripts committed before the run. https://doi.org/10.5281/zenodo.25599016
 - **Keyed Values real-world corpus**: a pre-registered scan of the GitHub Advisory Database found 52 fixed public bugs of this type from 39 packages. Labels are mine and Claude's, not independently checked; 185 advisories were excluded on titles alone, so the count is a floor. https://doi.org/10.5281/zenodo.25568028
 - **Keyed Values, fourth bug set**: 15 in-scope bugs drawn by a seeded shuffle from the corpus above, with rules and cases committed before scoring. 15/15 caught, 1 false alarm on the fixed versions; the simple pattern rules caught 4 or fewer. These are Python models of the bugs written by me and Claude, so the result overstates what a run on the real libraries would give. https://github.com/KeerthikumarSampathkumar/keyed-values/blob/main/evaluation/real-bugs/RESULTS_v04.md (archived: https://doi.org/10.5281/zenodo.25594265)
@@ -31,4 +32,4 @@ ORCID: https://orcid.org/0009-0005-5615-015X
 
 ## Looking for
 
-An independent reviewer for the witness-testing re-score (about 30 minutes, 10 cases). See the review repository above.
+An independent reviewer for the witness-testing re-score (10 cases, about 15 minutes each). See the review repository above.
