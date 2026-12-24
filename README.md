@@ -10,7 +10,7 @@ ORCID: https://orcid.org/0009-0005-5615-015X
 |---|---|---|
 | **Reasoned Absence** | Why is this value missing? | https://doi.org/10.5281/zenodo.25051098 |
 | **Keyed Values** | What does this cached value depend on? A cached value must not depend on anything its cache key leaves out. | https://doi.org/10.5281/zenodo.25489153 (repo: https://github.com/KeerthikumarSampathkumar/keyed-values) |
- **Reasoned Freshness** | How old is this value? | https://doi.org/10.5281/zenodo.25330422 (repo: https://github.com/KeerthikumarSampathkumar/reasoned-freshness) 
+| **Reasoned Freshness** | How old is this value? | https://doi.org/10.5281/zenodo.25330422 (repo: https://github.com/KeerthikumarSampathkumar/reasoned-freshness) |
 
 ## Evidence and studies
 
@@ -18,6 +18,7 @@ ORCID: https://orcid.org/0009-0005-5615-015X
   - Evidence kit (plans, harness, case files, logs, hashes): https://doi.org/10.5281/zenodo.25518215
   - Request for an independent re-score of 10 cases: https://github.com/KeerthikumarSampathkumar/witness-testing-review (still open)
 - **Keyed Values real-world corpus**: a pre-registered scan of the GitHub Advisory Database found 52 fixed public bugs of this type from 39 packages. Labels are mine and Claude's, not independently checked; 185 advisories were excluded on titles alone, so the count is a floor. https://doi.org/10.5281/zenodo.25568028
+- **Keyed Values, fourth bug set**: 15 in-scope bugs drawn by a seeded shuffle from the corpus above, with rules and cases committed before scoring. 15/15 caught, 1 false alarm on the fixed versions; the simple pattern rules caught 4 or fewer. These are Python models of the bugs written by me and Claude, so the result overstates what a run on the real libraries would give. https://github.com/KeerthikumarSampathkumar/keyed-values/blob/main/evaluation/real-bugs/RESULTS_v04.md
 - **Signature-coverage witness test**: a frozen plan, then a case-supply check. A web-search attempt found at most 4 cases; a systematic scan of the advisory database found 23 distinct cases (12 outside the well-studied XML-signature-wrapping family), so the pre-set stop rule was not triggered. Stage C (building the checker) has not started and waits for an independent reviewer. https://doi.org/10.5281/zenodo.25567602 (repo: https://github.com/KeerthikumarSampathkumar/sigcover-plan)
 
 ## How I try to work
