@@ -14,6 +14,7 @@ ORCID: https://orcid.org/0009-0005-5615-015X
 
 ## Evidence and studies
 
+- **Start here: Witness testing and Keyed Values, what a pre-registered programme shows, and what it does not** (6-page write-up, written by me with AI assistance). One readable account of all the studies below, what the evidence supports and what it does not. https://doi.org/10.5281/zenodo.25602981
 - **Witness-based testing of four bug classes, and a prospective test of Keyed Values 0.4.2** (preprint, version 2). Change one factor, run twice, report two disagreeing inputs. Pre-set pass bar; failed conditions reported. Version 2 adds a small extension (Round 5): three more datetime cases, all caught, and a new stale-grant check that caught both cases that qualified (two cases, so no rate is claimed). The first study's numbers are unchanged. https://doi.org/10.5281/zenodo.25597475 (all versions: https://doi.org/10.5281/zenodo.25519571)
   - Evidence kit, version 22 (plans, harness, case files, logs, hashes, Round 5): https://doi.org/10.5281/zenodo.25597103 (all versions: https://doi.org/10.5281/zenodo.25518214)
   - Request for an independent re-score of 10 cases: https://github.com/KeerthikumarSampathkumar/witness-testing-review (still open)
