@@ -4,16 +4,19 @@ Independent researcher in software testing. I work with an AI assistant (Claude,
 
 ORCID: https://orcid.org/0009-0005-5615-015X
 
+Website: https://keerthikumarsampathkumar.github.io/cachelore/
+
 ## A family of three questions about values in software
 
 | Project | The question | Link |
 |---|---|---|
 | **Reasoned Absence** | Why is this value missing? | https://doi.org/10.5281/zenodo.25051098 |
-| **Keyed Values** | What does this cached value depend on? A cached value must not depend on anything its cache key leaves out. | https://doi.org/10.5281/zenodo.25628783 (version 0.8.0; all versions: https://doi.org/10.5281/zenodo.25232783; repo: https://github.com/KeerthikumarSampathkumar/keyed-values) |
+| **Keyed Values** | What does this cached value depend on? A cached value must not depend on anything its cache key leaves out. | https://doi.org/10.5281/zenodo.25788875 (version 0.10.1; all versions: https://doi.org/10.5281/zenodo.25232783; repo: https://github.com/KeerthikumarSampathkumar/keyed-values) |
 | **Reasoned Freshness** | How old is this value? | https://doi.org/10.5281/zenodo.25330422 (repo: https://github.com/KeerthikumarSampathkumar/reasoned-freshness) |
 
 ## Evidence and studies
 
+- **Fixed upstream:** LiteLLM's OpenTelemetry logger never marked cache hits and changed the request model's name on hits. I reported it in https://github.com/BerriAI/litellm/issues/62290 and the maintainers fixed it in https://github.com/BerriAI/litellm/pull/62354 (December 2026).
 - **Start here: Witness testing and Keyed Values, what a pre-registered programme shows, and what it does not** (6-page write-up, written by me with AI assistance). One readable account of all the studies below, what the evidence supports and what it does not. https://doi.org/10.5281/zenodo.25602981
 - **Witness-based testing of four bug classes, and a prospective test of Keyed Values 0.4.2** (preprint, version 2). Change one factor, run twice, report two disagreeing inputs. Pre-set pass bar; failed conditions reported. Version 2 adds a small extension (Round 5): three more datetime cases, all caught, and a new stale-grant check that caught both cases that qualified (two cases, so no rate is claimed). The first study's numbers are unchanged. https://doi.org/10.5281/zenodo.25597475 (all versions: https://doi.org/10.5281/zenodo.25519571)
   - Evidence kit, version 22 (plans, harness, case files, logs, hashes, Round 5): https://doi.org/10.5281/zenodo.25597103 (all versions: https://doi.org/10.5281/zenodo.25518214)
